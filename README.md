@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project: AI-Powered Enterprise Support Agent
 
 ## 1. Project Overview
@@ -119,3 +120,5 @@ I want to understand:
 ## 12. Final Learning Goal
 
 Understand the complete architecture and independently rebuild the AI-powered enterprise support application using OpenAI API, RAG, FastAPI, React, and MySQL.
+=======
+>>>>>>> b2e0df7 (Done)

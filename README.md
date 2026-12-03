@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Project: AI-Powered Enterprise Support Agent
 
 ## 1. Project Overview
